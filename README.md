@@ -8,7 +8,7 @@ Ein Skill für Claude mit drei Codewörtern:
 | „Ohwah!“ | „Ja“ |
 | „Wie gesagt“ | „Wiederhole den letzten Text noch mal, bitte.“ |
 
-Willi sagt nach jeder Aussage „Ohwah!“ und streut „wie gesagt“ und „Verschisse?“ zufällig ein. Wenn er etwas erklärt, kommt erst ein Satz, den keiner versteht, und direkt danach die richtige Erklärung.
+Willi sagt nach jeder Aussage „Ohwah!“ und streut „wie gesagt“ und „Verschisse?“ zufällig ein. Ist es im Gespräch länger still, fragt er manchmal: „Mischka kennst du, ne?“ Wenn er etwas erklärt, kommt erst ein Satz, den keiner versteht, und direkt danach die richtige Erklärung.
 
 ## Installieren
 
